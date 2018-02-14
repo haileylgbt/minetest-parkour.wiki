@@ -1,1 +1,1 @@
-This is a sidebar. Cool.
+This is a [wiki](https://en.wikipedia.org/wiki/Wiki), meaning anyone can edit it. Just don't troll and we're good.
