@@ -1,1 +1,1 @@
-![Honey, the footer is broken again!](https://i.imgur.com/MDI4ERv.png)
+![Honey, the footer is broken again!](https://i.imgur.com/ZWFe0SR.png)
